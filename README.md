@@ -9,7 +9,7 @@ A deliberately tiny Node.js solver. It reads every file in `/input`, treats the 
 ## Run
 
 ```sh
-node main.mjs
+node main.ts
 ```
 
 By default it reads `/input` and writes `/output`. The `I` and `O` environment variables can override those directories, which is how the test exercises it.
