@@ -16,7 +16,7 @@ test('encodes the sample input exactly', () => {
   mkdirSync(output);
   writeFileSync(join(input, 'sample.in'), '3\r\nAAABBC\r\nZZZZZ\r\nABBBAA\r\n');
 
-  const run = spawnSync(process.execPath, [join(root, 'main.mjs')], {
+  const run = spawnSync(process.execPath, [join(root, 'main.ts')], {
     env: { ...process.env, I: input, O: output },
     encoding: 'utf8',
   });
@@ -33,7 +33,7 @@ test('handles long runs and single characters', () => {
   mkdirSync(output);
   writeFileSync(join(input, 'case.in'), '2\nAAAAAAAAAAAA\nQ\n');
 
-  const run = spawnSync(process.execPath, [join(root, 'main.mjs')], {
+  const run = spawnSync(process.execPath, [join(root, 'main.ts')], {
     env: { ...process.env, I: input, O: output },
     encoding: 'utf8',
   });
